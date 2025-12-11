@@ -1,0 +1,120 @@
+body {
+    font-family: "Poppins", sans-serif;
+    background: #eef1f7;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.task-wrapper {
+    width: 420px;
+    padding: 28px;
+    background: #ffffff;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e6e6e6;
+}
+
+.task-heading {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #374151;
+}
+
+.task-form {
+    display: flex;
+    gap: 10px;
+}
+
+.task-input {
+    flex: 1;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    outline: none;
+    font-size: 15px;
+    color: #374151;
+    background: #f9fafb;
+}
+
+.task-input::placeholder {
+    color: #9ca3af;
+}
+
+.task-btn {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.task-add {
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    color: white;
+}
+
+.task-add:hover {
+    transform: translateY(-2px);
+}
+
+.task-list {
+    margin-top: 22px;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f9fafb;
+    padding: 12px 14px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #e5e7eb;
+}
+
+.task-text {
+    font-size: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-action-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: none;
+    background: #eef2f7;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.task-edit {
+    color: #3b82f6;
+}
+
+.task-edit:hover {
+    background: #dbeafe;
+}
+
+task-delete {
+    color: #ef4444;
+}
+
+.task-delete:hover {
+    background: #fee2e2;
+}
